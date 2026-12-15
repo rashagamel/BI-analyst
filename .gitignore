@@ -18,3 +18,8 @@ dist/
 *api-key*
 *apikey*
 *secret*
+
+# Local testing artifacts
+chart.html
+test_gemini.py
+tatus
